@@ -1,0 +1,40 @@
+{
+  "project_type": "dashboard",
+  "modules": [
+    "files",
+    "folders",
+    "users",
+    "settings"
+  ],
+  "pages": [
+    "login",
+    "register",
+    "dashboard",
+    "files",
+    "folders",
+    "file_upload",
+    "file_share",
+    "user_profile",
+    "admin_panel"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "dashboard",
+      "files",
+      "folders",
+      "file_upload",
+      "file_share",
+      "user_profile"
+    ],
+    "admin": [
+      "admin_panel",
+      "user_management",
+      "storage_management",
+      "settings"
+    ]
+  }
+}
